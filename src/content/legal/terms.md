@@ -71,3 +71,16 @@ Any dispute arising from services provided under a signed work-authorization for
 Veterans Remediation & Restoration is committed to making this website usable by everyone, including people who rely on assistive technologies such as screen readers, keyboard navigation, or display magnification. We aim to meet the Web Content Accessibility Guidelines (WCAG) 2.1 Level AA standards, and the site has been built with semantic markup and descriptive alt text with that goal in mind.
 
 If you encounter a barrier, a form that won't submit with a keyboard, an image without a description, or any other issue, please reach out. You can email us at veteranspcusa@gmail.com or call (337) 344-1248, and we will work to address the reported issue within a reasonable timeframe. Accessibility is an ongoing effort, not a one-time checkbox.
+
+## SMS / Text Messaging Terms
+
+Veterans Remediation & Restoration runs a customer care text program for customers and people who ask us to contact them about our services. By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to these terms.
+
+- **Program:** Veterans Remediation & Restoration customer care texts about your request: confirmations, scheduling, appointment reminders, technician arrival times, job updates, and follow-up after the job. We do not send marketing texts to anyone who has not separately opted in to them.
+- **Message frequency:** Message frequency varies.
+- **Cost:** Msg and data rates may apply.
+- **Opting out and help:** Reply STOP to opt out, HELP for help. After STOP you will receive one final message confirming you have been unsubscribed, and no further texts will be sent unless you opt in again.
+- **Support:** call us at (337) 344-1248 or email veteranspcusa@gmail.com.
+- **Not a condition of purchase:** consent to receive text messages is not a condition of purchasing any goods or services from us.
+- **Carriers:** Carriers are not liable for delayed or undelivered messages.
+- **Privacy:** we never share or sell your mobile number or your text messaging opt-in data and consent with third parties or affiliates for marketing purposes. See our [Privacy Policy](/privacy/).

@@ -28,7 +28,7 @@ The website may also collect basic, non-identifying analytics data, pages visite
 
 ## How We Use Your Information
 
-The information you share is used for one purpose: to help you. That means responding to your inquiry, scheduling an estimate, and, if you authorize us to, coordinating with your insurance carrier to document the loss and process your claim. We do not use your contact information for marketing lists, and we do not send unsolicited communications.
+The information you share is used for one purpose: to help you. That means responding to your inquiry, scheduling an estimate, and, if you authorize us to, coordinating with your insurance carrier to document the loss and process your claim. We only contact you about your request or services you asked about, and we do not send unsolicited communications.
 
 If your restoration project involves insurance documentation, we may prepare written scope reports, photographs, and moisture logs. Those records are created on your behalf and shared only as directed by you or as required by your carrier.
 
@@ -37,6 +37,14 @@ If your restoration project involves insurance documentation, we may prepare wri
 We do not sell, rent, or trade your personal information to third parties. The only time your information leaves our office is when you've asked us to coordinate with an insurance adjuster, a mortgage servicer, or another party directly involved in your claim, and only to the extent necessary to move your project forward.
 
 We may be required to disclose information if compelled by law, but we will not do so beyond what is legally required.
+
+## Text Messaging and Mobile Information
+
+Veterans Remediation & Restoration sends text messages to people who give us their mobile number on our website forms or who ask us to contact them. We text you about your request: appointment scheduling and reminders, technician arrival times, job updates, and service follow-up after the job, such as a request to review our work.
+
+By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to receive text messages from Veterans Remediation & Restoration. Consent to receive texts is not a condition of any purchase. Message frequency varies. Msg and data rates may apply. Reply STOP to opt out, HELP for help, or call us at (337) 344-1248. Full texting terms are in our [Terms of Service](/terms/).
+
+Mobile phone numbers and text message opt-in data are never shared with or sold to third parties or affiliates for marketing purposes. Text messaging originator opt-in data and consent will not be shared with any third parties. Veterans Remediation & Restoration collects your mobile number and your text opt-in consent (including when and how you gave it) only to send the messages you agreed to receive and to honor opt-out requests.
 
 ## Data Retention
 
