@@ -1,7 +1,7 @@
 ---
 archetype: "blog-post"
 title: "Case Study: Water Damage Restoration in Santa Rosa Beach, FL"
-h1: "Case Study: Water Damage Restoration in Santa Rosa Beach, FL"
+h1: "A Hidden Leak, Mold and Water Damage in a Santa Rosa Beach Home"
 meta_description: "A Santa Rosa Beach home suffered hidden water intrusion and mold after a leak was never properly located. See how Veterans Remediation & Restoration helped."
 primary_keyword: "water damage restoration case study santa rosa beach"
 secondary_keywords: []

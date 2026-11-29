@@ -1,12 +1,19 @@
 ---
-// Case study detail — same rendering conventions as blog posts (truth-gated
-// content from case_study_intake), with city/service context up top.
+// Case study detail, LIGHT THEME (CSM 11-29, Veterans/Kenny: "case study page is
+// not clear", "Wording & layout"). The dark starter's page printed the light
+// theme's dark text on navy; it was fixed site by site (Legacy 11-20, RestoPros,
+// Veterans 11-29) and never here, so every light scaffold/retheme brought it
+// back. This overlay is what light sites get; rendered_check.py guards it.
+// Layout: where + when, the plain headline (h1 field, else the title), the
+// one-line summary, then the story with its photos.
 import { getCollection } from "astro:content";
 import BaseLayout from "~/layouts/BaseLayout.astro";
 import CtaBanner from "~/components/CtaBanner.astro";
 import FAQSection from "~/components/FAQSection.astro";
 import InternalLinks from "~/components/InternalLinks.astro";
 import { brand } from "~/lib/brand";
+// 24/7 law (2026-10-10): round-the-clock copy only when brand.hours says 24/7.
+const is247 = /24\s*[\/x-]?\s*7|24 ?hours/i.test(String(brand.hours || ""));
 
 export async function getStaticPaths() {
   const studies = await getCollection("caseStudies");
@@ -17,8 +24,9 @@ const { entry } = Astro.props;
 const { Content } = await entry.render();
 const data = entry.data;
 const heroImage = data.hero || "/images/hero-bg.webp";
-const dateStr = new Date(data.published_at).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+const dateStr = new Date(data.published_at).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
 const where = [data.city, data.state].filter(Boolean).join(", ");
+const headline = (data as any).h1 || data.title;
 ---
 
 <BaseLayout
@@ -34,18 +42,21 @@ const where = [data.city, data.state].filter(Boolean).join(", ");
   breadcrumb={data.breadcrumb || [{ name: "Home", url: "/" }, { name: "Case Studies", url: "/case-studies/" }, { name: data.title }]}
   faq={data.faq}
 >
-  <section class="relative min-h-[420px] flex items-end overflow-hidden bg-white border-b border-dark/10">
+  <section class="relative min-h-[360px] flex items-end overflow-hidden bg-white border-b border-dark/10">
     <div class="absolute inset-0 z-0">
-      <img src={heroImage} alt={data.title} class="w-full h-full object-cover" loading="eager" />
-      <div class="absolute inset-0 bg-gradient-to-t from-white/95 via-white/80 to-white/25"></div>
+      <img src={heroImage} alt="" class="w-full h-full object-cover" loading="eager" />
+      <div class="absolute inset-0 bg-gradient-to-t from-white via-white/90 to-white/40"></div>
     </div>
-    <div class="container-wide relative z-10 py-16 max-w-4xl">
-      <div class="eyebrow">{where ? `${where} · ${dateStr}` : dateStr}</div>
-      <h1 class="mb-0">{data.title}</h1>
+    <div class="container-wide relative z-10 py-12 md:py-16 max-w-4xl">
+      <div class="eyebrow">Case Study · {where ? `${where} · ${dateStr}` : dateStr}</div>
+      <h1 class="mb-0">{headline}</h1>
+      {data.meta_description && (
+        <p class="text-lg md:text-xl text-dark/85 mt-5 mb-0 leading-relaxed max-w-3xl">{data.meta_description}</p>
+      )}
     </div>
   </section>
 
-  <article class="section-first bg-white">
+  <article class="bg-white pt-12 pb-16 md:pt-16 md:pb-24">
     <div class="container-wide max-w-3xl mx-auto">
       <div class="prose-body">
         <Content />
@@ -55,7 +66,7 @@ const where = [data.city, data.state].filter(Boolean).join(", ");
 
   <FAQSection faq={data.faq} />
 
-  <CtaBanner heading="Dealing with something similar?" subheading="Call us and we will walk you through it." />
+  <CtaBanner heading="Dealing with something similar?" subheading={is247 ? "Call us 24/7. We answer the phone." : "Call us and we will walk you through it."} />
 
   <InternalLinks paths={data.internal_links} heading="More Real Jobs" eyebrow="Case Studies" />
 </BaseLayout>
