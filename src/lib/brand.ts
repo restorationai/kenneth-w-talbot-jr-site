@@ -60,7 +60,7 @@ export const brand = {
   googleMapsApiKey: "",
   // Analytics — set post-scaffold (scripts/analytics_set.py / create_ga4.py); no-op if empty
   ga4MeasurementId: "",
-  clarityProjectId: "",
+  clarityProjectId: "zlucb3ancn",
   logoUrl: "/images/logo.png",
   licenseNumbers: [] as string[],
   licenseAuthority: "Florida Department of Business & Professional Regulation (DBPR)",
