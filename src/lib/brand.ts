@@ -7,6 +7,11 @@ export const brand = {
   displayName: "Veterans Remediation & Restoration",
   // Registered DBA / trade name (backfilled by rename_site_sync.py on old scaffolds).
   dbaName: "Veterans Remediation & Restoration - 24/7 Mold Remediation, Water and Fire Damage Restoration",
+  // THE BUSINESS NAME every name block prints (Santino 2026-12-06,
+  // scripts/site_name_match.py): Google's public name for the main profile,
+  // or the full new name once the rename switched the site. Read through
+  // src/lib/siteName.ts googleNameOr(). Empty = each block's older field.
+  googleName: "Veterans Remediation & Restoration - 24/7 Mold Remediation, Water and Fire Damage Restoration",
   // Brand name as text beside the header logo (Santino 2026-11-21): set
   // ONLY by the rename flow (header_name_rollout.py) from the Citations
   // Building stage on. false = logo only.
